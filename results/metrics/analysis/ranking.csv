@@ -1,0 +1,6 @@
+model,classificação,regressão
+MLP,1.9,1.0
+RBF,3.6,2.75
+ELM,2.6,2.25
+LVQ,3.5,4.5
+SOM,3.4,4.5

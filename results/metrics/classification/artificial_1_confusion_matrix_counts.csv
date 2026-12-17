@@ -1,0 +1,6 @@
+modelo,VN,FP,FN,VP
+MLP,6,0,0,2
+RBF,6,0,0,2
+ELM,6,0,0,2
+LVQ,6,0,0,2
+SOM,6,0,0,2
